@@ -122,6 +122,7 @@
         <h3>과정 안내</h3>
         <ul id="infoList"></ul>
         <a href="contact.html" class="btn btn-red" style="width:100%;">상담 신청하기</a>
+        <a id="kakaoApply" href="https://pf.kakao.com/_xdifaX/chat" class="btn" style="width:100%; margin-top:10px; background:#FEE500; color:#111011; display:none;" target="_blank" rel="noopener">카카오톡 채널로 문의하기</a>
       </div>
     </div>
   </div>
@@ -264,6 +265,10 @@
     li.innerHTML = '<span><b>'+row[0]+'</b> : '+row[1]+'</span>';
     infoHost.appendChild(li);
   });
+
+  if (key === 'youth') {
+    document.getElementById('kakaoApply').style.display = 'flex';
+  }
 </script>
 
 <script src="/alarm.js" defer></script></body>
